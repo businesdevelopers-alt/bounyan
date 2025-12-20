@@ -35,6 +35,25 @@ html {
   scroll-behavior: smooth;
 }
 
+.skip-link {
+  position: absolute;
+  top: -60px;
+  right: 24px;
+  background: var(--primary);
+  color: #03120a;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-weight: 800;
+  text-decoration: none;
+  transition: top 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 12px 30px rgba(126, 219, 155, 0.25);
+  z-index: 12;
+}
+
+.skip-link:focus-visible {
+  top: 16px;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -411,6 +430,11 @@ textarea {
   border: 1px solid var(--border);
   background: rgba(255, 255, 255, 0.04);
   color: var(--text);
+}
+
+.is-invalid {
+  border-color: #ffb347;
+  box-shadow: 0 0 0 1px #ffb347;
 }
 
 input:focus,

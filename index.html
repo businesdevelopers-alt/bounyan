@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#home">تجاوز إلى المحتوى</a>
   <header class="topbar">
     <div class="logo">بنيان</div>
     <nav class="nav" aria-label="التنقل الرئيسي">
@@ -26,7 +27,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="page-content">
     <section class="hero" id="home">
       <div class="hero__content">
         <p class="eyebrow">حلول بناء وتجربة رقمية</p>
@@ -212,7 +213,7 @@
             </label>
             <button type="submit" class="btn btn--primary">إرسال</button>
           </div>
-          <p class="form__hint" role="status"></p>
+          <p class="form__hint" role="status" aria-live="polite"></p>
         </form>
       </div>
       <div class="cta__panel">

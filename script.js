@@ -5,6 +5,7 @@ const form = document.querySelector('.contact-form');
 const hint = document.querySelector('.form__hint');
 const yearEl = document.getElementById('year');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const inputs = form ? form.querySelectorAll('input, textarea') : [];
 
 function toggleNav() {
   const isOpen = navList.classList.toggle('is-open');
@@ -18,6 +19,14 @@ if (navToggle && navList) {
     if (event.target.tagName === 'A' && navList.classList.contains('is-open')) {
       navList.classList.remove('is-open');
       navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('keyup', (event) => {
+    if (event.key === 'Escape' && navList.classList.contains('is-open')) {
+      navList.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.focus();
     }
   });
 }
@@ -56,15 +65,37 @@ const metricObserver = new IntersectionObserver(animateMetrics, {
 
 metricValues.forEach((el) => metricObserver.observe(el));
 
-form.addEventListener('submit', (event) => {
+function clearErrors() {
+  inputs.forEach((input) => input.classList.remove('is-invalid'));
+}
+
+function validateEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+}
+
+form?.addEventListener('submit', (event) => {
   event.preventDefault();
+  if (!form || !hint) return;
+
   const formData = new FormData(form);
   const name = formData.get('name');
   const email = formData.get('email');
   const message = formData.get('message');
+  clearErrors();
 
   if (!name || !email || !message) {
+    inputs.forEach((input) => {
+      if (!input.value) input.classList.add('is-invalid');
+    });
     hint.textContent = 'يرجى تعبئة الحقول المطلوبة.';
+    hint.style.color = '#ffb347';
+    return;
+  }
+
+  if (!validateEmail(email)) {
+    const emailInput = form.querySelector('input[type=\"email\"]');
+    emailInput?.classList.add('is-invalid');
+    hint.textContent = 'الرجاء إدخال بريد إلكتروني صحيح.';
     hint.style.color = '#ffb347';
     return;
   }
