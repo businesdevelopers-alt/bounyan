@@ -31,6 +31,10 @@ body {
   min-height: 100vh;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -145,6 +149,13 @@ main {
   font-weight: 700;
   cursor: pointer;
   transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.nav__toggle:focus-visible,
+.nav__list a:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid rgba(126, 219, 155, 0.6);
+  outline-offset: 3px;
 }
 
 .btn--primary {
@@ -532,5 +543,20 @@ textarea:focus {
 
   .hero__visual {
     height: 280px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .btn:hover {
+    transform: none;
   }
 }

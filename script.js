@@ -3,20 +3,24 @@ const navList = document.getElementById('nav-list');
 const metricValues = document.querySelectorAll('.metric-card__value');
 const form = document.querySelector('.contact-form');
 const hint = document.querySelector('.form__hint');
+const yearEl = document.getElementById('year');
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function toggleNav() {
   const isOpen = navList.classList.toggle('is-open');
   navToggle.setAttribute('aria-expanded', String(isOpen));
 }
 
-navToggle.addEventListener('click', toggleNav);
+if (navToggle && navList) {
+  navToggle.addEventListener('click', toggleNav);
 
-navList.addEventListener('click', (event) => {
-  if (event.target.tagName === 'A' && navList.classList.contains('is-open')) {
-    navList.classList.remove('is-open');
-    navToggle.setAttribute('aria-expanded', 'false');
-  }
-});
+  navList.addEventListener('click', (event) => {
+    if (event.target.tagName === 'A' && navList.classList.contains('is-open')) {
+      navList.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
 
 function animateMetrics(entries, observer) {
   entries.forEach((entry) => {
@@ -27,17 +31,21 @@ function animateMetrics(entries, observer) {
     const duration = 1400;
     const start = performance.now();
 
-    function step(now) {
-      const progress = Math.min((now - start) / duration, 1);
-      const current = Math.floor(progress * target);
-      el.textContent = current.toLocaleString('ar-EG');
+    if (prefersReducedMotion) {
+      el.textContent = target.toLocaleString('ar-EG');
+    } else {
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const current = Math.floor(progress * target);
+        el.textContent = current.toLocaleString('ar-EG');
 
-      if (progress < 1) {
-        requestAnimationFrame(step);
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        }
       }
-    }
 
-    requestAnimationFrame(step);
+      requestAnimationFrame(step);
+    }
     observer.unobserve(el);
   });
 }
@@ -65,3 +73,7 @@ form.addEventListener('submit', (event) => {
   hint.style.color = 'var(--primary)';
   form.reset();
 });
+
+if (yearEl) {
+  yearEl.textContent = new Date().getFullYear();
+}
