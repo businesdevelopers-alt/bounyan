@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنيان | حلول رقمية متكاملة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">بنيان</div>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-list">القائمة</button>
+      <ul id="nav-list" class="nav__list">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#process">المنهجية</a></li>
+        <li><a href="#portfolio">الأعمال</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="eyebrow">حلول بناء وتجربة رقمية</p>
+        <h1>نبني منصات ذكية تشبه رؤيتك وتكبر مع نمو أعمالك</h1>
+        <p class="lede">
+          فريق بنيان يجمع بين التصميم، الهندسة، والبيانات لنحوّل الأفكار إلى منتجات رقمية جاهزة للإطلاق، مع تركيز كامل على
+          الأداء وتجربة المستخدم.
+        </p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#contact">ابدأ مشروعك</a>
+          <a class="btn btn--ghost" href="#portfolio">مشاريع منجزة</a>
+        </div>
+        <div class="hero__metrics" aria-label="إحصائيات مختصرة">
+          <div class="metric-card">
+            <p class="metric-card__label">مشاريع مكتملة</p>
+            <p class="metric-card__value" data-target="68">0</p>
+            <p class="metric-card__hint">مختلفة بين الويب والجوال</p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-card__label">رضى العملاء</p>
+            <p class="metric-card__value" data-target="96">0</p>
+            <p class="metric-card__hint">نسبة متوسط التقييم</p>
+          </div>
+          <div class="metric-card">
+            <p class="metric-card__label">زمن الإطلاق</p>
+            <p class="metric-card__value" data-target="4">0</p>
+            <p class="metric-card__hint">أسابيع لنسخة أولية جاهزة</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="orb orb--primary"></div>
+        <div class="orb orb--secondary"></div>
+        <div class="glass-card">
+          <p class="glass-card__title">تجربة مستخدم</p>
+          <p class="glass-card__body">نماذج تفاعلية عالية الوضوح مدعومة باختبارات حقيقية.</p>
+        </div>
+        <div class="glass-card glass-card--offset">
+          <p class="glass-card__title">هندسة سحابية</p>
+          <p class="glass-card__body">معمارية مرنة تعتمد على المايكروسيرفس والأمن أولاً.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-section" id="services">
+      <div class="section-header">
+        <p class="eyebrow">ما نقدمه</p>
+        <h2>حزمة متكاملة من الخدمات الرقمية</h2>
+        <p class="section-lede">
+          نرافقك في كل مرحلة: من اكتشاف المشكلة، مرورًا بتصميم تجربة المستخدم، وحتى الإطلاق والمراقبة المستمرة.
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="info-card">
+          <div class="info-card__icon">🎯</div>
+          <h3>استكشاف وحلول</h3>
+          <p>ورش عمل لإطار القيمة، خرائط رحلة المستخدم، ودراسات جدوى تقنية قبل كتابة أي سطر.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-card__icon">🧭</div>
+          <h3>تصميم UX/UI</h3>
+          <p>نماذج تفاعلية، أدلة تصميم قابلة للتوسّع، وتجربة متسقة عبر الويب والجوال.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-card__icon">⚙️</div>
+          <h3>تطوير وهندسة</h3>
+          <p>تطوير واجهات أمامية حديثة، واجهات برمجة آمنة، وتكامل سلس مع البنى القائمة.</p>
+        </article>
+        <article class="info-card">
+          <div class="info-card__icon">📈</div>
+          <h3>تحسين ونمو</h3>
+          <p>تتبع تحليلات معمّقة، اختبارات A/B، وتحسين الأداء لضمان تجربة سريعة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="dual-section" id="process">
+      <div class="section-header">
+        <p class="eyebrow">كيف نعمل</p>
+        <h2>منهجية واضحة وسريعة التنفيذ</h2>
+        <p class="section-lede">مسار عمل مرن يحافظ على وضوح الخطوات والنتائج في كل مرحلة.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__badge">1</div>
+          <div>
+            <h3>تحليل وتخطيط</h3>
+            <p>جمع المتطلبات، تحديد المقاييس، ورسم خارطة طريق بأولويات واضحة.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__badge">2</div>
+          <div>
+            <h3>تصميم واختبار</h3>
+            <p>نماذج أولية تفاعلية مع اختبارات مبكرة للتأكد من ملاءمة التجربة للمستخدم.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__badge">3</div>
+          <div>
+            <h3>تطوير وإطلاق</h3>
+            <p>تطوير متدرج، نشر مستمر، وبنية قابلة للتوسع مع مراقبة للأداء.</p>
+          </div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__badge">4</div>
+          <div>
+            <h3>تحسين مستمر</h3>
+            <p>تحليل البيانات، تجارب تحسين، وخطط تطوير لحصد نتائج طويلة الأمد.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-section" id="portfolio">
+      <div class="section-header">
+        <p class="eyebrow">أعمال مختارة</p>
+        <h2>نقطة التقاء بين التصميم والهندسة</h2>
+        <p class="section-lede">عيّنات من مشاريع متنوعة في قطاعات تقنية، مالية، وتعليمية.</p>
+      </div>
+      <div class="card-grid card-grid--loose">
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="pill">منصات تعليمية</div>
+            <span class="dot"></span>
+          </div>
+          <h3>أكاديمية رقمية تفاعلية</h3>
+          <p>تجربة تعلم متدرجة مع لوحات بيانات للمدربين والتقييم الفوري للمتعلمين.</p>
+          <ul>
+            <li>لوحة متابعة لأكثر من 40 ألف مستخدم نشط</li>
+            <li>زمن تحميل أقل من 1.2 ثانية</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="pill">خدمات مالية</div>
+            <span class="dot"></span>
+          </div>
+          <h3>محفظة دفع سحابية</h3>
+          <p>تجربة دفع فورية مع إجراءات أمان متعددة الطبقات وإدارة صلاحيات دقيقة.</p>
+          <ul>
+            <li>تكامل مع بوابات متعددة وحماية ضد الاحتيال</li>
+            <li>مؤشر توافر 99.95% عبر البيئة السحابية</li>
+          </ul>
+        </article>
+        <article class="project-card">
+          <div class="project-card__header">
+            <div class="pill">سلاسل الإمداد</div>
+            <span class="dot"></span>
+          </div>
+          <h3>منصة تشغيل لوجستي</h3>
+          <p>لوحة تحكم آنية لتتبع الشحنات، إدارة المخزون، وتنبيهات ذكية للمخاطر.</p>
+          <ul>
+            <li>تحسين استخدام الأسطول بنسبة 18%</li>
+            <li>تنبيهات متقدمة مبنية على البيانات</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta__content">
+        <p class="eyebrow">فلنبدأ</p>
+        <h2>جاهزون لبناء الإصدار القادم من منتجك</h2>
+        <p class="section-lede">أخبرنا عن أهدافك وسيتواصل فريقنا خلال 24 ساعة.</p>
+        <form class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">الاسم الكامل</label>
+            <input id="name" name="name" type="text" placeholder="اسمك" required />
+          </div>
+          <div class="form-row">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" name="email" type="email" placeholder="name@email.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">تفاصيل المشروع</label>
+            <textarea id="message" name="message" rows="3" placeholder="ما هو التحدي الذي ترغب بحله؟" required></textarea>
+          </div>
+          <div class="form-row form-row--inline">
+            <label class="checkbox">
+              <input id="newsletter" type="checkbox" name="newsletter" />
+              <span>أرغب في استلام مستجدات بنيان</span>
+            </label>
+            <button type="submit" class="btn btn--primary">إرسال</button>
+          </div>
+          <p class="form__hint" role="status"></p>
+        </form>
+      </div>
+      <div class="cta__panel">
+        <div class="cta__badge">+10 سنوات خبرة</div>
+        <p class="cta__text">فرقنا تعمل ضمن أطر رشيقة لضمان نتائج قابلة للقياس في كل مرحلة.</p>
+        <div class="cta__stats">
+          <div>
+            <p class="cta__stat">14</p>
+            <p class="cta__label">مطور وخبير تجربة</p>
+          </div>
+          <div>
+            <p class="cta__stat">6</p>
+            <p class="cta__label">شراكات طويلة الأمد</p>
+          </div>
+          <div>
+            <p class="cta__stat">3</p>
+            <p class="cta__label">مناطق زمنية للتواجد الفوري</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p class="logo">بنيان</p>
+      <p class="footer__lede">نبني التجارب الرقمية التي يثق بها المستخدمون، ونواكب نمو أعمالك خطوة بخطوة.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">الخدمات</a>
+      <a href="#portfolio">الأعمال</a>
+      <a href="#contact">تواصل</a>
+    </div>
+    <p class="footer__note">© 2024 بنيان. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
