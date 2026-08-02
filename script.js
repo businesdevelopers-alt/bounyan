@@ -100,9 +100,8 @@ form?.addEventListener('submit', (event) => {
     return;
   }
 
-  hint.textContent = 'تم استلام الرسالة، سنعاود التواصل خلال 24 ساعة.';
+  hint.textContent = 'البيانات صحيحة، لكن لم يتم إرسال الرسالة لأن النموذج تجريبي حاليًا.';
   hint.style.color = 'var(--primary)';
-  form.reset();
 });
 
 if (yearEl) {
