@@ -450,6 +450,17 @@ textarea:focus {
   color: var(--muted);
 }
 
+.checkbox input {
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.form__notice {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 8px 0 16px;
+}
+
 .form__hint {
   color: var(--primary);
   min-height: 22px;
@@ -563,6 +574,18 @@ textarea:focus {
 @media (max-width: 540px) {
   main {
     padding: 0 18px 72px;
+  }
+
+  .hero,
+  .dual-section,
+  .cta {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero__content,
+  .cta__content,
+  .cta__panel {
+    min-width: 0;
   }
 
   .hero__visual {
